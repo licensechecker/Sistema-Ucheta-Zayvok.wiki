@@ -1,0 +1,6 @@
+Не знаете как можно поменять айпишник на координаторе от ViPNet модели HW1000 с прошивкой 4-ой версии? Тогда вам следует обратить внимание на [https://www.mrkaban.ru/post/kak-pomenyat-ip-adres-na-koordinatore-vipnet-hw1000/](https://www.mrkaban.ru/post/kak-pomenyat-ip-adres-na-koordinatore-vipnet-hw1000/)(https://www.mrkaban.ru/post/kak-pomenyat-ip-adres-na-koordinatore-vipnet-hw1000/).
+
+Простую инструкцию по резервному копированию конфигурации координатора ViPNet  HW1000 4-ой версии прошивки можно найти [[https://www.mrkaban.ru/post/kak-pomenyat-ip-adres-na-koordinatore-vipnet-hw1000/](https://www.mrkaban.ru/post/kak-pomenyat-ip-adres-na-koordinatore-vipnet-hw1000/)](https://www.mrkaban.ru/post/rezervnoe-kopirovanie-konfiguracii-vipnet-coordinator-hw1000/).
+
+
+Иногда нужно вытащить список абонентов из вашего координатора ViPNet HW1000 4-ой версии прошивки, как это сделать я написал [https://www.mrkaban.ru/post/kak-pomenyat-ip-adres-na-koordinatore-vipnet-hw1000/](https://www.mrkaban.ru/post/kak-pomenyat-ip-adres-na-koordinatore-vipnet-hw1000/)(https://www.mrkaban.ru/post/eksport-spiska-klientov-iz-koordinatora-vipnet-hw1000/).
